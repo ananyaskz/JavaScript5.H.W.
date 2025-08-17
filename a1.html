@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Sum of Arguments : </p>
+    <p id="answer"></p>
+    <script>
+        function add() {
+            var sum =0;
+            for(var i = 0; i <arguments.length; i++) {
+                sum = sum + arguments[i];
+            }
+            return sum;
+        }
+        document.getElementById("answer").innerHTML = add(25,60,10,5,5,75,37);
+    </script>
+</body>
+</html>
